@@ -1,4 +1,4 @@
-## 5 Wineries located in Walla walla WA
+## 5 Wineries located in Walla Walla WA
 
 **[Foundry Vineyards](https://www.foundryvineyards.com/book-online)**
 
